@@ -1,0 +1,98 @@
+
+(rules PCB freerouting.dsn
+  (snap_angle 
+    fortyfive_degree
+  )
+  (autoroute_settings
+    (fanout off)
+    (autoroute on)
+    (postroute off)
+    (vias on)
+    (via_costs 50)
+    (plane_via_costs 5)
+    (start_ripup_costs 100)
+    (start_pass_no 1)
+    (layer_rule Front
+      (active on)
+      (preferred_direction horizontal)
+      (preferred_direction_trace_costs 1.8)
+      (against_preferred_direction_trace_costs 5.7)
+    )
+    (layer_rule In1.Cu
+      (active on)
+      (preferred_direction vertical)
+      (preferred_direction_trace_costs 1.0)
+      (against_preferred_direction_trace_costs 2.9)
+    )
+    (layer_rule In2.Cu
+      (active on)
+      (preferred_direction horizontal)
+      (preferred_direction_trace_costs 1.0)
+      (against_preferred_direction_trace_costs 4.9)
+    )
+    (layer_rule Back
+      (active on)
+      (preferred_direction vertical)
+      (preferred_direction_trace_costs 1.8)
+      (against_preferred_direction_trace_costs 3.7)
+    )
+  )
+  (rule
+    (width 127.0)
+    (clearance 127.0)
+    (clearance 63.5 (type smd_to_turn_gap))
+    (clearance 31.8 (type smd))
+    (clearance 127.0 (type "kicad_default"))
+  )
+  (padstack "Via[0-3]_600:300_um"
+    (shape
+      (circle Front 600.0 0.0 0.0)
+    )
+    (shape
+      (circle In1.Cu 600.0 0.0 0.0)
+    )
+    (shape
+      (circle In2.Cu 600.0 0.0 0.0)
+    )
+    (shape
+      (circle Back 600.0 0.0 0.0)
+    )
+    (attach off)
+  )
+  (via 
+    "Via[0-3]_600:300_um" "Via[0-3]_600:300_um" default
+  )
+  (via 
+    "Via[0-3]_600:300_um-kicad_default" "Via[0-3]_600:300_um" "kicad_default"
+  )
+  (via_rule
+    default "Via[0-3]_600:300_um"
+  )
+  (via_rule
+    "kicad_default" "Via[0-3]_600:300_um-kicad_default"
+  )
+  (class default
+    (clearance_class default)
+    (via_rule default)
+    (rule
+      (width 127.0)
+    )
+    (circuit 
+      (use_layer Front In1.Cu In2.Cu Back)
+    )
+  )
+  (class "kicad_default"
+    GND "Net-(C1-Pad1)" "Net-(C1-Pad2)" "Net-(C2-Pad2)" "Net-(U3A--)" "Net-(U4-CAP+)" "Net-(U4-CAP-)" "-5V"
+    "Net-(D1-K)" "Net-(D1-A)" "Net-(D2-K)" "Net-(J1-Pin_1)" +5V "Net-(J4-Pin_2)" "Net-(J4-Pin_1)" "Net-(R1-Pad2)"
+    "Net-(R1-Pad1)" "Net-(U2A--)" "Net-(U2B--)" "Net-(R6-Pad2)" "Net-(U3B--)" "unconnected-(U4-NC-Pad1)" "unconnected-(U4-LV-Pad6)" "unconnected-(U4-OSC-Pad7)"
+    "unconnected-(RV1-Pad2)"
+    (clearance_class "kicad_default")
+    (via_rule "kicad_default")
+    (rule
+      (width 127.0)
+    )
+    (circuit 
+      (use_layer Front In1.Cu In2.Cu Back)
+    )
+  )
+)

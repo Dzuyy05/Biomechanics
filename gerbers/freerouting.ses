@@ -1,0 +1,899 @@
+(session freerouting.ses
+  (base_design freerouting.dsn)
+  (placement
+    (resolution um 10)
+    (component Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+      (place R6 1005900 -672800 front 180)
+    )
+    (component "Package_DIP:DIP-8_W7.62mm_Socket"
+      (place U2 896400 -634000 front 90)
+      (place U3 1085600 -632000 front 90)
+      (place U1 755600 -632100 front 90)
+      (place U4 599600 -629800 front 90)
+    )
+    (component Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+      (place C2 1145800 -668800 front 0)
+      (place C1 782800 -516800 front 0)
+    )
+    (component "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
+      (place J2 675300 -492550 front 0)
+    )
+    (component Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal::1
+      (place R4 892600 -481800 front 0)
+      (place R7 826700 -672800 front 0)
+      (place R2 756800 -475800 front 0)
+      (place R9 1041700 -670800 front 0)
+    )
+    (component Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal::2
+      (place R5 1008800 -556800 front 270)
+      (place R3 1047800 -553700 front 270)
+    )
+    (component "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+      (place D1 893600 -522800 front 0)
+    )
+    (component Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+      (place J4 774200 -670800 front 270)
+      (place J1 1181200 -510800 front 270)
+    )
+    (component Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical
+      (place RV1 1020000 -494800 front 180)
+    )
+    (component Capacitor_THT:CP_Radial_D5.0mm_P2.50mm
+      (place C4 597400 -492700 front 0)
+      (place C3 612800 -672800 front 0)
+    )
+    (component "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal::1"
+      (place D2 863800 -633900 front 90)
+    )
+    (component Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal::3
+      (place R8 1197800 -630000 front 90)
+      (place R1 715800 -631300 front 90)
+    )
+  )
+  (was_is
+  )
+  (routes 
+    (resolution um 10)
+    (parser
+      (host_cad "KiCad's Pcbnew")
+      (host_version "9.0.7-9.0.7~ubuntu24.04.1")
+    )
+    (library_out 
+      (padstack "Via[0-3]_600:300_um"
+        (shape
+          (circle Front 6000 0 0)
+        )
+        (shape
+          (circle In1.Cu 6000 0 0)
+        )
+        (shape
+          (circle In2.Cu 6000 0 0)
+        )
+        (shape
+          (circle Back 6000 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-3]_600:300_um"
+        (shape
+          (circle Front 6000 0 0)
+        )
+        (shape
+          (circle In1.Cu 6000 0 0)
+        )
+        (shape
+          (circle In2.Cu 6000 0 0)
+        )
+        (shape
+          (circle Back 6000 0 0)
+        )
+        (attach off)
+      )
+    )
+    (network_out 
+      (net "Net-(C1-Pad1)"
+        (wire
+          (path Front 6000
+            806400 -555900
+            806400 -540400
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            806400 -540400
+            782800 -516800
+          )
+          (type protect)
+        )
+      )
+      (net "Net-(C1-Pad2)"
+        (wire
+          (path Front 6000
+            832800 -516800
+            791800 -475800
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            791800 -475800
+            756800 -475800
+          )
+          (type protect)
+        )
+      )
+      (net "Net-(C2-Pad2)"
+        (wire
+          (path Front 6000
+            1085600 -632000
+            1097920 -619675
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1097920 -619675
+            1142730 -619675
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1142730 -619675
+            1149100 -626046
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1149100 -626046
+            1149100 -637337
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1149100 -637337
+            1180560 -668800
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1180560 -668800
+            1195800 -668800
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1195800 -668800
+            1183510 -681092
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1183510 -681092
+            1128190 -681092
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1128190 -681092
+            1117900 -670800
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1197800 -630000
+            1195800 -632000
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1195800 -632000
+            1195800 -668800
+          )
+          (type protect)
+        )
+      )
+      (net "Net-(U3A--)"
+        (wire
+          (path Front 6000
+            1145800 -668800
+            1110040 -633045
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1110040 -633045
+            1110040 -632955
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1110040 -632955
+            1111000 -632000
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1041700 -670800
+            1072290 -670800
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1072290 -670800
+            1110040 -633045
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            902900 -672800
+            915586 -685486
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            915586 -685486
+            1027010 -685486
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1027010 -685486
+            1041700 -670800
+          )
+          (type protect)
+        )
+      )
+      (net "Net-(U4-CAP+)"
+        (wire
+          (path Front 6000
+            625000 -629800
+            625000 -660600
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            625000 -660600
+            612800 -672800
+          )
+          (type protect)
+        )
+      )
+      (net "Net-(U4-CAP-)"
+        (wire
+          (path Front 6000
+            637800 -672800
+            675800 -634800
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            675800 -634800
+            675800 -629800
+          )
+          (type protect)
+        )
+      )
+      (net "-5V"
+        (wire
+          (path Front 6000
+            831800 -613449
+            735649 -613449
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            735649 -613449
+            675800 -553600
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            831800 -613449
+            831800 -632100
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            972600 -634000
+            952049 -613449
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            952049 -613449
+            831800 -613449
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1161800 -632000
+            1161800 -627732
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1161800 -627732
+            1146080 -612009
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1146080 -612009
+            994591 -612009
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            994591 -612009
+            972600 -634000
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            622400 -492700
+            675800 -546100
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            675800 -546100
+            675800 -553600
+          )
+          (type protect)
+        )
+      )
+      (net "Net-(D1-K)"
+        (wire
+          (path Front 6000
+            893600 -536193
+            885307 -536193
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            921800 -557800
+            900193 -536193
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            900193 -536193
+            893600 -536193
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            893600 -522800
+            893600 -536193
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            885307 -536193
+            863800 -557700
+          )
+          (type protect)
+        )
+      )
+      (net "Net-(D1-A)"
+        (wire
+          (path Front 6000
+            968800 -481800
+            969800 -482800
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            969800 -482800
+            969800 -522800
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            969800 -522800
+            974800 -522800
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            974800 -522800
+            1008800 -556800
+          )
+          (type protect)
+        )
+      )
+      (net "Net-(D2-K)"
+        (wire
+          (path Front 6000
+            863800 -633900
+            876396 -621304
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            876396 -621304
+            934504 -621304
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            934504 -621304
+            947200 -634000
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1047800 -629900
+            1038100 -620202
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1038100 -620202
+            1004220 -620202
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1004220 -620202
+            977528 -646897
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            977528 -646897
+            960097 -646897
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            960097 -646897
+            947200 -634000
+          )
+          (type protect)
+        )
+      )
+      (net "Net-(J1-Pin_1)"
+        (wire
+          (path Front 6000
+            1181200 -510800
+            1159370 -532633
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1159370 -532633
+            1134170 -532633
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1134170 -532633
+            1111000 -555800
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1181200 -510800
+            1165200 -494800
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1165200 -494800
+            1070800 -494800
+          )
+          (type protect)
+        )
+      )
+      (net +5V
+        (wire
+          (path Front 6000
+            1085600 -555800
+            1130400 -511000
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1130400 -511000
+            1130400 -510800
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            896400 -557800
+            916635 -578035
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            916635 -578035
+            1063360 -578035
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1063360 -578035
+            1085600 -555800
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            781000 -555900
+            740440 -515340
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            740440 -515340
+            698090 -515340
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            698090 -515340
+            675300 -492550
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            896400 -557800
+            883916 -570284
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            883916 -570284
+            795384 -570284
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            795384 -570284
+            781000 -555900
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            599600 -553600
+            584805 -538805
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            584805 -538805
+            584805 -484257
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            584805 -484257
+            589055 -480007
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            589055 -480007
+            662757 -480007
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            662757 -480007
+            675300 -492550
+          )
+          (type protect)
+        )
+      )
+      (net "Net-(J4-Pin_2)"
+        (wire
+          (path Front 6000
+            748800 -670800
+            781000 -638600
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            781000 -638600
+            781000 -632100
+          )
+          (type protect)
+        )
+      )
+      (net "Net-(J4-Pin_1)"
+        (wire
+          (path Front 6000
+            774200 -670800
+            774200 -658013
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            774200 -658013
+            780487 -658013
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            780487 -658013
+            806400 -632100
+          )
+          (type protect)
+        )
+      )
+      (net "Net-(R1-Pad2)"
+        (wire
+          (path Front 6000
+            715800 -555100
+            754800 -555100
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            754800 -555100
+            755600 -555900
+          )
+          (type protect)
+        )
+      )
+      (net "Net-(R1-Pad1)"
+        (wire
+          (path Front 6000
+            755600 -632100
+            716600 -632100
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            716600 -632100
+            715800 -631300
+          )
+          (type protect)
+        )
+      )
+      (net "Net-(U2A--)"
+        (wire
+          (path Front 6000
+            921800 -634000
+            960600 -672800
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            960600 -672800
+            1005900 -672800
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1005900 -672800
+            1008800 -669900
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1008800 -669900
+            1008800 -633000
+          )
+          (type protect)
+        )
+      )
+      (net "Net-(U2B--)"
+        (wire
+          (path Front 6000
+            833000 -475800
+            886600 -475800
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            886600 -475800
+            892600 -481800
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            947200 -557800
+            947200 -536400
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            947200 -536400
+            892600 -481800
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1047800 -553700
+            1031210 -570286
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1031210 -570286
+            959686 -570286
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            959686 -570286
+            947200 -557800
+          )
+          (type protect)
+        )
+      )
+      (net "Net-(R6-Pad2)"
+        (wire
+          (path Front 6000
+            929700 -672800
+            901195 -644295
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            901195 -644295
+            896400 -644295
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            896400 -644295
+            896400 -634000
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            826700 -672800
+            867895 -672800
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            867895 -672800
+            896400 -644295
+          )
+          (type protect)
+        )
+      )
+      (net "Net-(U3B--)"
+        (wire
+          (path Front 6000
+            1187160 -543157
+            1197800 -553800
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1136400 -555800
+            1149040 -543157
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1149040 -543157
+            1187160 -543157
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1020000 -494800
+            1031840 -482957
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1031840 -482957
+            1177150 -482957
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1177150 -482957
+            1193990 -499793
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1193990 -499793
+            1193990 -536327
+          )
+          (type protect)
+        )
+        (wire
+          (path Front 6000
+            1193990 -536327
+            1187160 -543157
+          )
+          (type protect)
+        )
+      )
+    )
+  )
+)
